@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Market | Buy & Sell</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Campus<span>Market</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#marketplace">Marketplace</a>
+                <a href="#categories">Categories</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="#marketplace" class="login-btn">Login</a>
+                <a href="#marketplace" class="sell-btn">+ Sell Item</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-heading">
+                YOUR CAMPUS. YOUR MARKETPLACE.
+            </p>
+
+            <h1>
+                Buy Smart.<br>
+                Sell Easy.
+            </h1>
+
+            <p class="hero-description">
+                Buy and sell books, electronics and other
+                essentials within your college community.
+            </p>
+
+            <a href="#marketplace" class="primary-btn">
+                Explore Marketplace →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=800"
+                alt="University campus"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-section" id="marketplace">
+
+        <h2>Find What You Need</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search books, calculators, laptops..."
+            >
+
+            <button id="searchButton">Search</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="categories-section" id="categories">
+
+        <h2>Browse Categories</h2>
+
+        <div class="category-container">
+
+            <button class="category-card active"
+                data-category="All">
+                <span>🛍️</span>
+                <p>All Items</p>
+            </button>
+
+            <button class="category-card"
+                data-category="Books">
+                <span>📚</span>
+                <p>Books</p>
+            </button>
+
+            <button class="category-card"
+                data-category="Electronics">
+                <span>💻</span>
+                <p>Electronics</p>
+            </button>
+
+            <button class="category-card"
+                data-category="Stationery">
+                <span>✏️</span>
+                <p>Stationery</p>
+            </button>
+
+            <button class="category-card"
+                data-category="Accessories">
+                <span>🎒</span>
+                <p>Accessories</p>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+    <section class="products-section">
+
+        <div class="section-heading">
+
+            <div>
+                <h2>Featured Products</h2>
+                <p>Discover items from your campus community.</p>
+            </div>
+
+            <a href="#marketplace">View All →</a>
+
+        </div>
+
+        <div class="product-container" id="productContainer">
+            <!-- Products will be added using JavaScript -->
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No products found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- Sell Banner -->
+    <section class="sell-banner">
+
+        <div>
+            <h2>Have something to sell?</h2>
+
+            <p>
+                Give your unused items a new home.
+                Start selling within your campus!
+            </p>
+        </div>
+
+        <a href="#marketplace" class="banner-btn">
+            Start Selling →
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>Campus<span>Market</span></h2>
+
+        <p>
+            Making campus buying and selling easier.
+        </p>
+
+        <p class="copyright">
+            © 2026 Campus Market. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
